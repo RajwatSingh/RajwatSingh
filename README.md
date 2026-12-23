@@ -1,4 +1,4 @@
-<p><a href="https://rajwat-singh.com/fairkalah"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-phone-dark.webp"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-dark.webp"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-light.webp" alt="Rajwat Singh. I build software that takes over work people were doing by hand. Below the headline is a Mancala board: play my bot." width="100%"></picture></a></p>
+<p><a href="https://rajwat-singh.com/fairkalah"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-phone-dark.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-phone-light.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-light.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hero-light.svg" alt="Rajwat Singh. I build software that takes over work people were doing by hand. Below the headline is a Mancala board: play my bot." width="100%"></picture></a></p>
 
 <p>
 <a href="https://rajwat-singh.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/portfolio-dark.webp"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/portfolio-light.webp" alt="Portfolio: rajwat-singh.com" height="44"></picture></a>
@@ -11,7 +11,7 @@ I'm a software and data-systems engineer working in Go, Python and SQL. My proje
 
 I graduate from Gettysburg College in **May 2027**. I'm open to **new-grad software engineering roles**, and to relocating for one.
 
-## Projects
+<h2><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-projects-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-projects-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-projects-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-projects-light.svg" alt="Projects" width="100%"></picture></h2>
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ I graduate from Gettysburg College in **May 2027**. I'm open to **new-grad softw
 - [CogniSpeak](https://github.com/RajwatSingh/CogniSpeak): a speech-analysis pipeline from HackHarvard 2024, by a team of three. A demo, not a diagnosis.
 - [nvim](https://github.com/RajwatSingh/nvim): my Neovim config.
 
-## Lately
+<h2><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-lately-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-lately-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-lately-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-lately-light.svg" alt="Lately" width="100%"></picture></h2>
 
 *December 2026*
 
@@ -83,7 +83,9 @@ I graduate from Gettysburg College in **May 2027**. I'm open to **new-grad softw
 - Moved [Palamedes](https://github.com/dannguyen111/palamedes) to recording Stripe payments through a webhook.
 - Practising algorithms in Python, [one NeetCode problem at a time](https://github.com/RajwatSingh/neetcode-submissions).
 
-## Experience
+<h2><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-experience-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-experience-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-experience-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-experience-light.svg" alt="Experience" width="100%"></picture></h2>
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-phone-dark.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-phone-light.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-light.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/numbers-light.svg" alt="9.5 million network calls collected at InvisiRisk. More than 80% less query compute at re:Members. 30 fixes and features in 50 days at re:Members. Twice the on-time dues payments with Palamedes." width="100%"></picture></p>
 
 **InvisiRisk**, Software Engineer Intern · May 2026 to Aug 2026
 - Built a Python data-labeling platform for an in-house ML security model, replacing manual inspection of **27,000 JSON captures** and **9.5M network calls**.
@@ -101,7 +103,7 @@ I graduate from Gettysburg College in **May 2027**. I'm open to **new-grad softw
 **Sigma Chi**, Treasurer · Jan 2026 to now
 - Run the budget, dues and reconciliation for 60+ members. House Manager in 2025.
 
-## Skills
+<h2><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-skills-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-skills-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-skills-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-skills-light.svg" alt="Skills" width="100%"></picture></h2>
 
 | | |
 |:--|:--|
@@ -111,7 +113,7 @@ I graduate from Gettysburg College in **May 2027**. I'm open to **new-grad softw
 | **Infrastructure** | AWS, Azure, Docker, GitHub Actions, Gitea Actions, Caddy, Linux |
 | **AI tools** | Claude Code, ML training-data labeling |
 
-## Education
+<h2><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-education-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-education-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-education-dark.svg"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/section-education-light.svg" alt="Education" width="100%"></picture></h2>
 
 **Gettysburg College**, B.S. Computer Science · Expected May 2027 · GPA **4.11** / 4.00 (an A+ counts as 4.33)
 
@@ -119,3 +121,5 @@ I graduate from Gettysburg College in **May 2027**. I'm open to **new-grad softw
 
 - **Founder Daniel William Cooper Academic Scholarship**, Sigma Chi Foundation: 1 of 7 nationwide, \$10,000
 - **Abraham Lincoln Scholar**, Gettysburg College merit scholarship: \$40,000
+
+<p><a href="mailto:rajwat2004@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hello.svg#still"><img src="https://raw.githubusercontent.com/RajwatSingh/RajwatSingh/main/assets/hello.svg" alt="Hiring for 2027? Say hello: rajwat2004@gmail.com" width="100%"></picture></a></p>
